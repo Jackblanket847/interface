@@ -16703,7 +16703,7 @@ __metadata:
     ui: "workspace:^"
     uniswap: "workspace:^"
     utilities: "workspace:^"
-    uuid: 9.0.0
+    uuid: 14.0.0
     wallet: "workspace:^"
     webpack: 5.90.0
     webpack-cli: 5.1.4
@@ -16934,7 +16934,7 @@ __metadata:
     uniswap: "workspace:^"
     use-resize-observer: 9.1.0
     utilities: "workspace:^"
-    uuid: 9.0.0
+    uuid: 14.0.0
     video-extensions: 1.2.0
     viem: 2.x
     wagmi: 2.9.3
@@ -17081,7 +17081,7 @@ __metadata:
     jest-expo: 52.0.3
     jest-extended: 4.0.2
     jest-transformer-svg: 2.0.0
-    lodash: 4.17.21
+    lodash: 4.18.1
     madge: 6.1.0
     mockdate: 3.0.5
     openai: 4.40.0
@@ -19775,14 +19775,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:1.6.5":
-  version: 1.6.5
-  resolution: "axios@npm:1.6.5"
+"axios@npm:1.15.0":
+  version: 1.15.0
+  resolution: "axios@npm:1.15.0"
   dependencies:
-    follow-redirects: ^1.15.4
-    form-data: ^4.0.0
-    proxy-from-env: ^1.1.0
-  checksum: e28d67b2d9134cb4608c44d8068b0678cfdccc652742e619006f27264a30c7aba13b2cd19c6f1f52ae195b5232734925928fb192d5c85feea7edd2f273df206d
+    follow-redirects: ^1.15.11
+    form-data: ^4.0.5
+    proxy-from-env: ^2.1.0
+  checksum: 95a8455554867a083ab3772fcadba42a22ec4bb546dccc66011556d837a07e544ae006675a30a5c43453f3e37e7c0982e934cec482c06b75abead2a2c157448a
   languageName: node
   linkType: hard
 
@@ -25783,6 +25783,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"es-set-tostringtag@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "es-set-tostringtag@npm:2.1.0"
+  dependencies:
+    es-errors: ^1.3.0
+    get-intrinsic: ^1.2.6
+    has-tostringtag: ^1.0.2
+    hasown: ^2.0.2
+  checksum: 789f35de4be3dc8d11fdcb91bc26af4ae3e6d602caa93299a8c45cf05d36cc5081454ae2a6d3afa09cceca214b76c046e4f8151e092e6fc7feeb5efb9e794fc6
+  languageName: node
+  linkType: hard
+
 "es-shim-unscopables@npm:^1.0.0, es-shim-unscopables@npm:^1.0.2":
   version: 1.0.2
   resolution: "es-shim-unscopables@npm:1.0.2"
@@ -28611,13 +28623,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.0.0, follow-redirects@npm:^1.12.1, follow-redirects@npm:^1.14.9, follow-redirects@npm:^1.15.4, follow-redirects@npm:^1.15.6":
+"follow-redirects@npm:^1.0.0, follow-redirects@npm:^1.12.1, follow-redirects@npm:^1.14.9, follow-redirects@npm:^1.15.6":
   version: 1.15.6
   resolution: "follow-redirects@npm:1.15.6"
   peerDependenciesMeta:
     debug:
       optional: true
   checksum: a62c378dfc8c00f60b9c80cab158ba54e99ba0239a5dd7c81245e5a5b39d10f0c35e249c3379eae719ff0285fff88c365dd446fab19dee771f1d76252df1bbf5
+  languageName: node
+  linkType: hard
+
+"follow-redirects@npm:^1.15.11":
+  version: 1.16.0
+  resolution: "follow-redirects@npm:1.16.0"
+  peerDependenciesMeta:
+    debug:
+      optional: true
+  checksum: e90dce4607b1f6b8b9883287f912585573c19088209ad82341d550a795b4ba514522b73b1b340cf618279df27975cd46504d09149be60291ba6767384c1fd8f8
   languageName: node
   linkType: hard
 
@@ -28778,6 +28800,19 @@ __metadata:
     combined-stream: ^1.0.8
     mime-types: ^2.1.12
   checksum: b019e8d35c8afc14a2bd8a7a92fa4f525a4726b6d5a9740e8d2623c30e308fbb58dc8469f90415a856698933c8479b01646a9dff33c87cc4e76d72aedbbf860d
+  languageName: node
+  linkType: hard
+
+"form-data@npm:^4.0.5":
+  version: 4.0.5
+  resolution: "form-data@npm:4.0.5"
+  dependencies:
+    asynckit: ^0.4.0
+    combined-stream: ^1.0.8
+    es-set-tostringtag: ^2.1.0
+    hasown: ^2.0.2
+    mime-types: ^2.1.12
+  checksum: af8328413c16d0cded5fccc975a44d227c5120fd46a9e81de8acf619d43ed838414cc6d7792195b30b248f76a65246949a129a4dadd148721948f90cd6d4fb69
   languageName: node
   linkType: hard
 
@@ -34668,6 +34703,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lodash@npm:4.18.1":
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: bb5f5b49aad29614e709af02b64c56b0f8b78c6a81434a3c1ae527d2f0f78ca08f9d9fb22aa825a053876c9d2166e9c01f31c356014b5e2bdc0556c057433102
+  languageName: node
+  linkType: hard
+
 "log-symbols@npm:4.1.0, log-symbols@npm:^4.0.0, log-symbols@npm:^4.1.0":
   version: 4.1.0
   resolution: "log-symbols@npm:4.1.0"
@@ -39700,6 +39742,13 @@ __metadata:
   version: 1.1.0
   resolution: "proxy-from-env@npm:1.1.0"
   checksum: ed7fcc2ba0a33404958e34d95d18638249a68c430e30fcb6c478497d72739ba64ce9810a24f53a7d921d0c065e5b78e3822759800698167256b04659366ca4d4
+  languageName: node
+  linkType: hard
+
+"proxy-from-env@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "proxy-from-env@npm:2.1.0"
+  checksum: b106ad790f26d47ba4791af3fe8cba5c8d35d85020119c82c05b413eb11b3ab97d2393ecaed51bca97c2788fa256408283dfeb4d970b2ebcae6702310f064e7e
   languageName: node
   linkType: hard
 
@@ -46693,7 +46742,7 @@ __metadata:
     typescript: 5.3.3
     uppercamelcase: 3.0.0
     utilities: "workspace:^"
-    uuid: 9.0.0
+    uuid: 14.0.0
     wcag-contrast: 3.0.0
   languageName: unknown
   linkType: soft
@@ -47071,7 +47120,7 @@ __metadata:
     "@uniswap/v3-sdk": 3.24.0
     "@uniswap/v4-sdk": 1.19.2
     apollo-link-rest: 0.9.0
-    axios: 1.6.5
+    axios: 1.15.0
     date-fns: 2.30.0
     dayjs: 1.11.7
     depcheck: 1.4.7
@@ -47095,7 +47144,7 @@ __metadata:
     jest-presets: "workspace:^"
     jotai: 1.3.7
     jsbi: 3.2.5
-    lodash: 4.17.21
+    lodash: 4.18.1
     ms: 2.1.3
     openapi-typescript-codegen: 0.27.0
     qs: 6.11.0
@@ -47129,7 +47178,7 @@ __metadata:
     typescript: 5.3.3
     ui: "workspace:^"
     utilities: "workspace:^"
-    uuid: 9.0.0
+    uuid: 14.0.0
     wagmi: 2.9.3
     wcag-contrast: 3.0.0
     zod: 3.22.4
@@ -47640,7 +47689,7 @@ __metadata:
     redux: 4.2.1
     subscriptions-transport-ws: 0.11.0
     typescript: 5.3.3
-    uuid: 9.0.0
+    uuid: 14.0.0
     zen-observable-ts: 1.2.5
   languageName: unknown
   linkType: soft
@@ -47652,12 +47701,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uuid@npm:9.0.0":
-  version: 9.0.0
-  resolution: "uuid@npm:9.0.0"
+"uuid@npm:14.0.0":
+  version: 14.0.0
+  resolution: "uuid@npm:14.0.0"
   bin:
-    uuid: dist/bin/uuid
-  checksum: 8dd2c83c43ddc7e1c71e36b60aea40030a6505139af6bee0f382ebcd1a56f6cd3028f7f06ffb07f8cf6ced320b76aea275284b224b002b289f89fe89c389b028
+    uuid: dist-node/bin/uuid
+  checksum: 08608584a79e987cdae000fa8eb724fa51dd8aafc136cd9fa9a8c87d07b246c56eec5fd9027fdb3e49a863eedf758bc19e325909ce281955c7a027fed67dc89e
   languageName: node
   linkType: hard
 
@@ -48171,7 +48220,7 @@ __metadata:
     "@uniswap/universal-router-sdk": 4.17.0
     "@uniswap/v3-sdk": 3.24.0
     apollo3-cache-persist: 0.14.1
-    axios: 1.6.5
+    axios: 1.15.0
     dayjs: 1.11.7
     depcheck: 1.4.7
     eslint: 8.44.0
@@ -48184,7 +48233,7 @@ __metadata:
     jest-extended: 4.0.2
     jest-presets: "workspace:^"
     jsbi: 3.2.5
-    lodash: 4.17.21
+    lodash: 4.18.1
     mockdate: 3.0.5
     no-yolo-signatures: 0.0.2
     react: 18.3.1
